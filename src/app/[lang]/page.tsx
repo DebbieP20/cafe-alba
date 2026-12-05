@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { lang } from "next/root-params";
 import { Photo } from "@/components/photo";
 import { type Locale, cafe, formatPrice, getText, isLocale } from "@/content/cafe";
+import { gallerySlots, photoCredits } from "@/content/photos";
 
 const highlightIcons = [CoffeeIcon, CroissantIcon, SunriseIcon];
 
@@ -157,14 +158,14 @@ export default async function Home() {
         <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
           <p className="text-sm font-bold tracking-widest text-terracotta uppercase">{t.gallery.eyebrow}</p>
           <h2 className="mt-2 text-3xl sm:text-4xl">{t.gallery.title}</h2>
-          <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4">
-            {(["gallery1", "gallery2", "gallery3", "gallery4"] as const).map((slot, i) => (
+          <div className={gallerySlots.length >= 4 ? "mt-10 grid grid-cols-2 gap-4 md:grid-cols-4" : "mt-10 grid grid-cols-2 gap-4 md:gap-6"}>
+            {gallerySlots.map((slot) => (
               <Photo
                 key={slot}
                 slot={slot}
                 locale={locale}
-                sizes="(min-width: 768px) 280px, 46vw"
-                className={i % 3 === 0 ? "aspect-3/4 w-full rounded-2xl" : "aspect-square w-full rounded-2xl md:aspect-3/4"}
+                sizes={gallerySlots.length >= 4 ? "(min-width: 768px) 280px, 46vw" : "(min-width: 768px) 560px, 46vw"}
+                className={gallerySlots.length >= 4 ? "aspect-4/5 w-full rounded-2xl" : "aspect-square w-full rounded-2xl"}
               />
             ))}
           </div>
@@ -223,6 +224,9 @@ export default async function Home() {
           <div className="mt-6 rounded-2xl border border-cream/15 p-5 text-sm">
             <p className="font-bold tracking-wide text-[#f0c09f] uppercase">{t.concept.badge}</p>
             <p className="mt-2 leading-relaxed">{t.concept.text}</p>
+            <p className="mt-3 text-xs text-cream/60">
+              {locale === "es" ? "Fotos" : "Photos"}: {photoCredits.join(", ")} / Unsplash
+            </p>
             <a href={cafe.logicynUrl[locale]} className="mt-3 inline-block font-semibold text-cream underline underline-offset-4 hover:text-[#f0c09f]">
               {t.concept.link} →
             </a>

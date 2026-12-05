@@ -87,7 +87,7 @@ const text = {
         },
       ] as MenuSection[],
     },
-    gallery: { eyebrow: "Gallery", title: "A look inside" },
+    gallery: { eyebrow: "Gallery", title: "From our kitchen" },
     visit: {
       eyebrow: "Visit us",
       title: "Come say hello",
@@ -176,7 +176,7 @@ const text = {
         },
       ] as MenuSection[],
     },
-    gallery: { eyebrow: "Galería", title: "Un vistazo adentro" },
+    gallery: { eyebrow: "Galería", title: "De nuestra cocina" },
     visit: {
       eyebrow: "Visítanos",
       title: "Ven a saludarnos",
