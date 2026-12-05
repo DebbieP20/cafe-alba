@@ -158,14 +158,14 @@ export default async function Home() {
         <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
           <p className="text-sm font-bold tracking-widest text-terracotta uppercase">{t.gallery.eyebrow}</p>
           <h2 className="mt-2 text-3xl sm:text-4xl">{t.gallery.title}</h2>
-          <div className={gallerySlots.length >= 4 ? "mt-10 grid grid-cols-2 gap-4 md:grid-cols-4" : "mt-10 grid grid-cols-2 gap-4 md:gap-6"}>
+          <div className={`mt-10 grid gap-3 sm:gap-5 ${{ 1: "grid-cols-1", 2: "grid-cols-2", 3: "grid-cols-3" }[gallerySlots.length] ?? "grid-cols-2 md:grid-cols-4"}`}>
             {gallerySlots.map((slot) => (
               <Photo
                 key={slot}
                 slot={slot}
                 locale={locale}
-                sizes={gallerySlots.length >= 4 ? "(min-width: 768px) 280px, 46vw" : "(min-width: 768px) 560px, 46vw"}
-                className={gallerySlots.length >= 4 ? "aspect-4/5 w-full rounded-2xl" : "aspect-square w-full rounded-2xl"}
+                sizes={`(min-width: 1152px) ${Math.round(1100 / gallerySlots.length)}px, ${Math.round(100 / Math.min(gallerySlots.length, 3))}vw`}
+                className="aspect-square w-full rounded-xl sm:aspect-4/5 sm:rounded-2xl"
               />
             ))}
           </div>

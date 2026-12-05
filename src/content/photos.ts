@@ -1,5 +1,6 @@
 import type { StaticImageData } from "next/image";
 import avocadoToast from "@/assets/photos/avocado-toast.webp";
+import cafeCounter from "@/assets/photos/cafe-counter.webp";
 import croissants from "@/assets/photos/croissants.webp";
 import heroLatte from "@/assets/photos/hero-latte.webp";
 import icedCoffee from "@/assets/photos/iced-coffee.webp";
@@ -16,9 +17,12 @@ export const photos: Partial<Record<PhotoSlot, { image: StaticImageData; alt: { 
     credit: "Fahmi Fakhrudin",
   },
   about: {
-    image: croissants,
-    alt: { en: "Fresh butter and almond croissants on a cooling rack.", es: "Croissants de mantequilla y de almendra recién horneados sobre una rejilla." },
-    credit: "Mahyar Motebassem",
+    image: cafeCounter,
+    alt: {
+      en: "A cozy coffee bar with an espresso machine, hanging lights and shelves of cups.",
+      es: "Una barra de café acogedora con máquina de espresso, lámparas colgantes y repisas con tazas.",
+    },
+    credit: "Nafinia Putra",
   },
   gallery1: {
     image: avocadoToast,
@@ -30,9 +34,14 @@ export const photos: Partial<Record<PhotoSlot, { image: StaticImageData; alt: { 
     alt: { en: "An iced latte in a glass on a wooden table.", es: "Un latte helado en un vaso sobre una mesa de madera." },
     credit: "Laughing Zhu",
   },
+  gallery3: {
+    image: croissants,
+    alt: { en: "Fresh butter and almond croissants on a cooling rack.", es: "Croissants de mantequilla y de almendra recién horneados sobre una rejilla." },
+    credit: "Mahyar Motebassem",
+  },
 };
 
 export const gallerySlots = (["gallery1", "gallery2", "gallery3", "gallery4"] as const).filter((s) => photos[s]);
 
 /** Photographers, for the credits line in the footer. */
-export const photoCredits = Object.values(photos).map((p) => p!.credit);
+export const photoCredits = [...new Set(Object.values(photos).map((p) => p!.credit))];
