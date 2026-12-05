@@ -8,7 +8,7 @@ test("English page: headline, menu, order by phone, and the concept note", async
   await expect(page.getByRole("heading", { name: "Made fresh, every day" })).toBeVisible();
   await expect(page.getByText("$5.25")).toBeVisible();
   await expect(page.getByRole("link", { name: /Order for pickup/ }).first()).toHaveAttribute("href", "tel:+15550100123");
-  await expect(page.getByText("Café Alba is not a real business")).toBeVisible();
+  await expect(page.getByText("Café Nogal is not a real business")).toBeVisible();
 });
 
 test("Spanish page and the language switch", async ({ page }) => {
@@ -17,7 +17,7 @@ test("Spanish page and the language switch", async ({ page }) => {
   await expect(page).toHaveURL("/es");
   await expect(page.locator("html")).toHaveAttribute("lang", "es");
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Buen café. Comida casera. Cada mañana.");
-  await expect(page.getByText("Café Alba no es un negocio real")).toBeVisible();
+  await expect(page.getByText("Café Nogal no es un negocio real")).toBeVisible();
   await page.getByRole("link", { name: /English/ }).click();
   await expect(page).toHaveURL("/");
 });

@@ -1,4 +1,4 @@
-// Everything about Café Alba, in English and Spanish. Café Alba is an imaginary
+// Everything about Café Nogal, in English and Spanish. Café Nogal is an imaginary
 // business: a concept website by LOGICYN Digital Solutions. The address and phone are
 // samples (555-01xx numbers are reserved for fiction), and there are no made-up reviews.
 
@@ -7,7 +7,7 @@ export type Locale = (typeof locales)[number];
 export const isLocale = (v: string): v is Locale => (locales as readonly string[]).includes(v);
 
 export const cafe = {
-  name: "Café Alba",
+  name: "Café Nogal",
   phone: "(555) 010-0123",
   phoneHref: "tel:+15550100123",
   address: { line1: "100 Sample Street", line2: "Your Town, USA" },
@@ -20,7 +20,7 @@ type MenuSection = { title: string; items: MenuItem[] };
 const text = {
   en: {
     meta: {
-      title: "Café Alba · Coffee & homemade food",
+      title: "Café Nogal · Coffee & homemade food",
       description: "A neighborhood café for coffee, breakfast and lunch. A concept website by LOGICYN Digital Solutions.",
     },
     nav: { menu: "Menu", about: "About", visit: "Visit", order: "Order for pickup", language: "Language", skip: "Skip to content" },
@@ -39,7 +39,7 @@ const text = {
       eyebrow: "About us",
       title: "A small café with a big welcome",
       text: [
-        "Café Alba is the kind of place where the barista knows your order and the pastries are still warm. We cook simple food with good ingredients, from classic breakfasts to Latin favorites.",
+        "Café Nogal is the kind of place where the barista knows your order and the pastries are still warm. We cook simple food with good ingredients, from classic breakfasts to Latin favorites.",
         "Stop by for a quick coffee, stay for lunch, or order ahead and pick it up on your way.",
       ],
     },
@@ -103,13 +103,13 @@ const text = {
     },
     concept: {
       badge: "Concept website",
-      text: "This is a concept website designed and built by LOGICYN Digital Solutions to show what a café website can look like. Café Alba is not a real business; the address, phone number and prices are examples.",
+      text: "This is a concept website designed and built by LOGICYN Digital Solutions to show what a café website can look like. Café Nogal is not a real business; the address, phone number and prices are examples.",
       link: "See more work by LOGICYN",
     },
   },
   es: {
     meta: {
-      title: "Café Alba · Café y comida casera",
+      title: "Café Nogal · Café y comida casera",
       description: "Un café de barrio para desayunar, almorzar y tomar un buen café. Sitio web conceptual de LOGICYN Digital Solutions.",
     },
     nav: { menu: "Menú", about: "Nosotros", visit: "Visítanos", order: "Pide para llevar", language: "Idioma", skip: "Ir al contenido" },
@@ -128,7 +128,7 @@ const text = {
       eyebrow: "Nosotros",
       title: "Un café pequeño con una gran bienvenida",
       text: [
-        "Café Alba es ese lugar donde el barista ya sabe lo que vas a pedir y el pan sigue calientito. Cocinamos comida sencilla con buenos ingredientes, desde desayunos clásicos hasta favoritos latinos.",
+        "Café Nogal es ese lugar donde el barista ya sabe lo que vas a pedir y el pan sigue calientito. Cocinamos comida sencilla con buenos ingredientes, desde desayunos clásicos hasta favoritos latinos.",
         "Pasa por un café rápido, quédate a almorzar o pide con anticipación y recógelo de camino.",
       ],
     },
@@ -192,7 +192,7 @@ const text = {
     },
     concept: {
       badge: "Sitio web conceptual",
-      text: "Este es un sitio web conceptual diseñado y desarrollado por LOGICYN Digital Solutions para mostrar cómo puede verse el sitio de un café. Café Alba no es un negocio real; la dirección, el teléfono y los precios son de ejemplo.",
+      text: "Este es un sitio web conceptual diseñado y desarrollado por LOGICYN Digital Solutions para mostrar cómo puede verse el sitio de un café. Café Nogal no es un negocio real; la dirección, el teléfono y los precios son de ejemplo.",
       link: "Ver más trabajos de LOGICYN",
     },
   },
