@@ -6,7 +6,7 @@ import heroLatte from "@/assets/photos/hero-latte.webp";
 import icedCoffee from "@/assets/photos/iced-coffee.webp";
 
 // The café's photos, free to use from Unsplash (Unsplash License). No shop names or logos
-// may appear in them: Café Alba is imaginary. A spot without a photo shows a warm
+// may appear in them: Café Nogal is imaginary. A spot without a photo shows a warm
 // placeholder; gallery spots without one are left out.
 export type PhotoSlot = "hero" | "about" | "gallery1" | "gallery2" | "gallery3" | "gallery4";
 

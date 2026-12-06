@@ -1,8 +1,8 @@
-# Café Alba (concept website)
+# Café Nogal (concept website)
 
 A **concept website** for an imaginary neighborhood café, designed and built by
 [LOGICYN Digital Solutions](https://logicyn-website.vercel.app) to show what a small
-café or restaurant site can look like. **Café Alba is not a real business**: the
+café or restaurant site can look like. **Café Nogal is not a real business**: the
 address, phone number (a reserved 555-01xx number) and prices are examples, and the site
 asks search engines not to list it.
 
